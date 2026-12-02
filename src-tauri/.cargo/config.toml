@@ -1,0 +1,5 @@
+# ScreenCaptureKit system-audio capture requires macOS 13+; building for 13
+# also avoids linking Swift back-deployment shims. Keep in sync with
+# tauri.conf.json → bundle.macOS.minimumSystemVersion.
+[env]
+MACOSX_DEPLOYMENT_TARGET = "13.0"

@@ -1,0 +1,23 @@
+[project]
+name = "interview-copilot-backend"
+version = "0.1.0"
+description = "Local FastAPI sidecar for Interview Copilot (audio processing, STT, AI, sessions)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.165,<1",
+  "uvicorn>=0.55,<1",
+  "websockets>=15",
+  "pydantic>=2.10,<3",
+  "httpx>=0.29,<1",
+  "numpy>=2",
+  "faster-whisper==1.2.1",
+  "pypdf>=7,<8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=1", "pyinstaller==6.22.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
